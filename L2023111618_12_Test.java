@@ -28,3 +28,5 @@ public class L2023111618_12_Test {
         assertEquals("10000", s.multiply("100", "100"));
     }
 }
+
+// 所有测试通过
